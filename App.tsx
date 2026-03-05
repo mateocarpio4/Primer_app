@@ -18,7 +18,7 @@ const App = () => {
   {/* <DimensionesScreen/> */}
   {/* <PositionRelativeScreen/> */}
   {/* <PosicionAbsolutaScreen/> */}
-  <FlexScreen/>
+  {/* <FlexScreen/> */}
   </SafeAreaView>
   )
 }
